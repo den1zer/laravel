@@ -1,5 +1,6 @@
 services:
   php:
+
     image: '${PHP_IMAGE}'
     restart: always
     tty: true
